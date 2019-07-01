@@ -24,7 +24,7 @@ Dieser Service stellt Daten der Typen: Module und StudyCourse bereit. Diese kön
 
 ### Beschreibung
 
-"Module" sind Module, also alle Veranstaltungen, Pflichtveranstaltungen, oder weitere allgemein definierte Sachen, die Credit Points haben (Dies beinhaltet z.B. Fächer und Abschlussarbeiten).
+"Module" sind Module, also alle Veranstaltungen, Pflichtveranstaltungen, oder weitere allgemein definierte Sachen, die Credit Points haben (Dies beinhaltet z.B. Fächer und Abschlussarbeiten). Ein Modul ist exakt einem Studiengang zugeordnet.
 
 | Felder | Type | Beschreibung         |
 | ------ | ---- | -------------------- |

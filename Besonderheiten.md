@@ -1,4 +1,6 @@
 # Besonderheiten
 
-- Es kann vorkommen, dass der die HOPS - APi nciht verfügbar ist. Dann werden kopien der Daten als Quelle genutzt.
+1. Es kann vorkommen, dass der die HOPS - API nicht verfügbar ist. Dann werden Kopien der Daten als Quelle genutzt.
+
+2. Das Modul Praxisprojekt existiert 2 mal in der Modultabelle mit den Kürzeln 1384 und 2318. Der wesentlicher unterschied ist, dass das Modul 1384 in der Zwischentabelle das Attribut ZUORDNUNG_CURRICULUM mit dem Wert Praxis-/Forschungsbezug hat und das Modul 2318 das Attribut ZUORDNUNG_CURRICULUM mit dem Wert Vertiefung bzw. Spezialisierung hat. Bezogen auf das Hops, wurde ermittelt, dass nur das Modul 2318 verwendet wird. Es gibt keinen anderen sinnhaften Unterschied. Daher wird Das Modul 1384 explizit herausgefiltert wrid beim import.
 

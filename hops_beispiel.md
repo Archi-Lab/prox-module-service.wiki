@@ -74,7 +74,7 @@ Diese Tabelle beinhaltet die Datensätze für Studiengänge, Richtung und Abschl
 
 Beispiel Datensatz für MODULECURRICULUM:
 
-Diee Tabelle ordent ein Moudl einem studiengang zu. vlt. ??
+Die Tabelle ordnet einem Studiengang Module zu.
 
 ```json
 {
