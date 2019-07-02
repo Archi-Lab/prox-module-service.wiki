@@ -1,5 +1,9 @@
 # Module Service
 
+Dieser Service ist Teil von dem System [Prox](https://github.com/Archi-Lab/prox-backlog).
+
+
+
 Service Name: module-service
 
 Dieser Service hat 2 Aufgaben
@@ -12,4 +16,10 @@ Neue Daten werden dem System hinzugefügt. Bereits existierende Datensätze werd
 Bei jedem Neustart des Services findet der Datenimport statt.
 
 Dieser Service stellt Daten der Typen: Module und StudyCourse bereit. Diese können per REST Schnittstelle abgefragt werden. Hierbei wird der HAL Standart eingehalten.
+
+## Interaktionsmöglichkeiten
+
+Dieser Service stellt Ressourcen bereit. Diese können abgefragt werden. Weitere Interaktionen sind nicht möglich.
+
+
 

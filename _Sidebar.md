@@ -1,8 +1,8 @@
 # Menu
 1. [Home](Home)
-2. [Changelog](changelog)
-3. [Ressourcen](ressourcen)
-5. [Berechtigungen](berchtigungen)
-5. [HOPS Transformation](hops_transfo)
-6. [Besonderheiten](besonderheiten)
+2. [Changelog](Changelog)
+3. [Ressourcen](Ressourcen)
+5. [Berechtigungen](Berchtigungen)
+5. [HOPS Transformation](Hops_transfo)
+6. [Besonderheiten](Besonderheiten)
 

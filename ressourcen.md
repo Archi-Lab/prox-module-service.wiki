@@ -26,10 +26,11 @@ Dieser Service stellt Daten der Typen: Module und StudyCourse bereit. Diese kön
 
 "Module" sind Module, also alle Veranstaltungen, Pflichtveranstaltungen, oder weitere allgemein definierte Sachen, die Credit Points haben (Dies beinhaltet z.B. Fächer und Abschlussarbeiten). Ein Modul ist exakt einem Studiengang zugeordnet.
 
-| Felder | Type | Beschreibung         |
-| ------ | ---- | -------------------- |
-| id     | UUID | Die ID des Elementes |
-| name   | Text | Der Name des Modules |
+| Felder      | Type | Beschreibung              |
+| ----------- | ---- | ------------------------- |
+| id          | UUID | Die ID des Elementes      |
+| name        | Text | Der Name des Modules      |
+| description | Text | Beschreibung eines Moduls |
 
 
 
@@ -43,7 +44,8 @@ Link zu search: "https://gpdev.archi-lab.io/modules/search"
 
 **Search Links:**
 
-findByName_NameContainingIgnoreCase: "https://gpdev.archi-lab.io/modules/search/findByName_NameContainingIgnoreCase{?name,page,size,sort}"
+findByName_NameContainingIgnoreCase: 
+`https://gpdev.archi-lab.io/modules/search/findByName_NameContainingIgnoreCase{?name,page,size,sort}`
 
 ### Ressource: StudyCourse
 
@@ -87,7 +89,7 @@ findByName_NameContainingIgnoreCase: "https://gpdev.archi-lab.io/modules/search/
 | Links             | Beschreibung                        |
 | ----------------- | ----------------------------------- |
 | self              | Self Link der Ressource             |
-| studyCourse       | Link, der auf diese Ressoruce zeigt |
+| studyCourse       | Link, der auf diese Ressource zeigt |
 | modules           | Liste Module dieses Studienganges   |
 | studyDirections   | Nicht Verwendet                     |
 | parentStudyCourse | Nicht Verwendet                     |
@@ -97,5 +99,6 @@ Link zu search: "https://gpdev.archi-lab.io/studyCourses/search"
 
 **Search Links:**
 
-findByAcademicDegree: "https://gpdev.archi-lab.io/studyCourses/search/findByAcademicDegree{?academicDegree}"
+findByAcademicDegree: 
+`https://gpdev.archi-lab.io/studyCourses/search/findByAcademicDegree{?academicDegree}`
 
