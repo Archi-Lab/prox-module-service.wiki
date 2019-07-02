@@ -1,6 +1,6 @@
 # Berechtigungen
 
-
+Die Authentifizierung findet über einen keycloack Server statt, und es wird ein Bearer Token für Anfragen von Rollen erwartet.
 
 Ressource: **Module** 
 Path: /modules/
