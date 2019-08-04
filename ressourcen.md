@@ -39,13 +39,13 @@ Dieser Service stellt Daten der Typen: Module und StudyCourse bereit. Diese kön
 | self   | Self Link der Ressource             |
 | module | Link, der auf diese Ressoruce zeigt |
 
-Link zu profile: "https://gpdev.archi-lab.io/profile/modules"
-Link zu search: "https://gpdev.archi-lab.io/modules/search"
+Link zu profile: "https://api.prox.archi-lab.io/profile/modules"
+Link zu search: "https://api.prox.archi-lab.io/modules/search"
 
 **Search Links:**
 
 findByName_NameContainingIgnoreCase: 
-`https://gpdev.archi-lab.io/modules/search/findByName_NameContainingIgnoreCase{?name,page,size,sort}`
+`https://api.prox.archi-lab.io/modules/search/findByName_NameContainingIgnoreCase{?name,page,size,sort}`
 
 ### Ressource: StudyCourse
 
@@ -94,11 +94,11 @@ findByName_NameContainingIgnoreCase:
 | studyDirections   | Nicht Verwendet                     |
 | parentStudyCourse | Nicht Verwendet                     |
 
-Link zu profile: "https://gpdev.archi-lab.io/profile/studyCourses"
-Link zu search: "https://gpdev.archi-lab.io/studyCourses/search"
+Link zu profile: "https://api.prox.archi-lab.io/profile/studyCourses"
+Link zu search: "https://api.prox.archi-lab.io/studyCourses/search"
 
 **Search Links:**
 
 findByAcademicDegree: 
-`https://gpdev.archi-lab.io/studyCourses/search/findByAcademicDegree{?academicDegree}`
+`https://api.prox.archi-lab.io/studyCourses/search/findByAcademicDegree{?academicDegree}`
 
