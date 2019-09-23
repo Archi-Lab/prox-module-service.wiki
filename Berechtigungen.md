@@ -6,19 +6,17 @@ Ressource: **Module**
 Pfad: /modules/  
 **Erlaubte Berechtigungen ** 
 
-| Rolle   | Aktion |
-| ------- | ------ |
-| Alle    | Get    |
-| Student | Get    |
-| Dozent  | Get    |
+| Rolle  | Aktion             |
+| ------ | ------------------ |
+| Alle   | Get, Head, Options |
+| Dozent | Get, Head, Options |
 
 Ressource: **StudyCourse**  
 Pfad: /studyCourses/  
 **Erlaubte Berechtigungen ** 
 
-| Rolle   | Aktion |
-| ------- | ------ |
-| Alle    | Get    |
-| Student | Get    |
-| Dozent  | Get    |
+| Rolle  | Aktion             |
+| ------ | ------------------ |
+| Alle   | Get, Head, Options |
+| Dozent | Get, Head, Options |
 
