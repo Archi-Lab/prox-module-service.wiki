@@ -16,10 +16,10 @@ Pfad: /modules/
       "projectType" : Type,
       "_links" : {
         "self" : {
-          "href" : "https://gpdev.archi-lab.io/modules/UUID"
+          "href" : "https://api.prox.archi-lab.io/modules/UUID"
         },
         "module" : {
-          "href" : "https://gpdev.archi-lab.io/modules/UUID"
+          "href" : "https://api.prox.archi-lab.io/modules/UUID"
         }
       }
     }
@@ -78,19 +78,19 @@ Pfad: /studyCourses/
       "academicDegree" : Abschlussart (Bachelor / Master),
       "_links" : {
         "self" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "studyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "modules" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/modules"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID/modules"
         },
         "studyDirections" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/studyDirections"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID/studyDirections"
         },
         "parentStudyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/parentStudyCourse"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID/parentStudyCourse"
         }
       }
     }
